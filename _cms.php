@@ -27,7 +27,7 @@ bootstrap(array(
 	'start_year' => '1977',
 	'theme' => 'pinbin',
 
-	//'styles' => ['styles'],
+	'styles' => ['styles'],
 	//'scripts' => ['main'],
 	//'head_hooks' => [__DIR__ . '/_ga.php', __DIR__ . '/_og-image.php', __DIR__ . '/_https.php'],
 	'safeName' => 'samata',

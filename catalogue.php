@@ -13,36 +13,36 @@ if (!$home) {
           <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
         </div>
 
+<div id="post-area" class="masonry">
 <?php
 $books = get_image_folder_2p('books', 'sku');
 
 $cols = 'object';
 $prices = tsv_to_array(file_get_contents('catalogue.tsv'), $cols);
-?>
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="300">
-<?php
+
 foreach ($books as $b) {
 $price = 'Not Found';
+$description = 'lorme ipssum dolor sit amet consectueru.';
+
 foreach ($prices as $price_item) {
 	if ($price_item[$cols->sku] == $b['sku']) {
 		$price = $price_item[$cols->price];
+		$description = $price_item[$cols->description];
 		break;
 	}
 }
 ?>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-<?php echo $slug; ?>">
-            <div class="<?php echo $home ? '' : 'portfolio-wrap'; ?>">
-              <img src="<?php echo cs_var('url');?>books/<?php echo $b['file']; ?>" class="img-fluid" alt="<?php echo $b['name']; ?>">
-              <div class="portfolio-info">
-                <h4><?php echo $b['name']; ?></h4>
-                <p><?php echo $b['sku']; ?></p>
-                <p>Price: Rs <?php echo $price; ?>/-</p>
-              </div>
+          <div class="post">
+            <div class="pinbin-image"><img src="<?php echo cs_var('url');?>books/<?php echo $b['file']; ?>" class="img-fluid" alt="<?php echo $b['name']; ?>"></div>
+            <div class="pinbin-category"><?php echo $b['sku']; ?><br>Price: Rs <?php echo $price; ?>/-</div>
+            <div class="pinbin-copy">
+              <h4><?php echo $b['name']; ?></h4>
+              <p><?php echo $description; ?></p>
             </div>
           </div>
 <?php } ?>
 
-        </div>
+</div>
 
       </div>
     </section><!-- End Portfolio Section -->
