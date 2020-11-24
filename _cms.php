@@ -20,6 +20,8 @@ bootstrap(array(
 		'date' => '29 Oct 2020',
 	],
 
+	'support_page_parameters' => true,
+
 	'robots' => 'noindex',
 	'contact_cta_link' => 'tel:+919444010706',
 	'contact_cta_text' => 'Order a Book',
@@ -28,7 +30,7 @@ bootstrap(array(
 	'theme' => 'pinbin',
 
 	'styles' => ['styles'],
-	//'scripts' => ['main'],
+	'scripts' => ['home'],
 	//'head_hooks' => [__DIR__ . '/_ga.php', __DIR__ . '/_og-image.php', __DIR__ . '/_https.php'],
 	'safeName' => 'samata',
 	'url' => cs_var('live') ? ($local ? 'http://localhost/cs/doms/amadeus-sites/samatabooks-live/' : 'https://samatabooks.in/') //https://sites.panishq.com/lamprey-live/

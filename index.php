@@ -1,4 +1,10 @@
+<?php
+include_once '_splash.php';
+?>
+
   <main id="main">
+
+<?php if (false) { ?>
 
   <!-- ======= Hero Section ======= -->
   <section id="hero-gradient" class="d-flex align-items-center gradient-bg" style="padding-top: 70px;">
@@ -66,6 +72,8 @@ foreach ($partners as $person) {?>
 
       </div>
     </section><!-- Partners Section -->
+<?php } ?>
+
 <?php } ?>
 
     <!-- ======= Contact Section ======= -->
