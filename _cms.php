@@ -1,5 +1,5 @@
 <?php
-if ($_SERVER['HTTP_HOST'] == 'samatabooks.in') {
+if (false && $_SERVER['HTTP_HOST'] == 'samatabooks.in') {
 	include_once 'index.html';
 	die();
 }
