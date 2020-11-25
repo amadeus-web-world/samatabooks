@@ -38,6 +38,7 @@ $(document).ready(function() {
 		//clearInterval(ticker); return;
 		$("#splash").hide();
 		$("#main").show();
+		$('#post-area').masonry(); //NB: so masonry can compute tiles
 			$("#masthead").show(); $("#show-again").show();
 		player.pause();
 		clearInterval(ticker);

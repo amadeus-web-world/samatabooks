@@ -16,8 +16,8 @@ bootstrap(array(
 	'byline' => 'Samatvam Yoga Uchyate',
 
 	'version' => [
-		'id' => '001',
-		'date' => '29 Oct 2020',
+		'id' => '002',
+		'date' => '25 Nov 2020',
 	],
 
 	'support_page_parameters' => true,

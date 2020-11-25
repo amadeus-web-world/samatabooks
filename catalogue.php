@@ -1,17 +1,15 @@
 <?php
 $home = cs_var('node') == 'index';
-if (!$home) {
 ?>
-
-<?php } ?>
     <!-- ======= Portfolio Section ======= -->
     <section style="margin-top: 40px" id="portfolio" class="portfolio">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2><?php echo $home ? '<a href="catalogue/available/">Available Books</a>' : 'SamataBooks Catalogue 2020'; ?></h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-          <p><a href="<?php echo cs_var('url');?>catalogue/">Available Books</a> | <a href="<?php echo cs_var('url');?>catalogue/all/">All Books</a></p>
+          <h2><?php echo $home ? '<a href="catalogue/">Available Books</a>' : 'SamataBooks Catalogue 2020'; ?></h2>
+          <p><?php content('catalogue_sub_heading'); ?></p>
+          <?php if (!$home) {?><p><a href="<?php echo cs_var('url');?>catalogue/">Available Books</a> | <a href="<?php echo cs_var('url');?>catalogue/all/">All Books</a></p><?php } ?>
+          <p>Contact us with your chosen titles and we will send them to you immediately. Kindly note that shipping will be extra.</p>
         </div>
 
 <div id="post-area" class="masonry">

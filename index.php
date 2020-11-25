@@ -4,8 +4,6 @@ include_once '_splash.php';
 
   <main id="main">
 
-<?php if (false) { ?>
-
   <!-- ======= Hero Section ======= -->
   <section id="hero-gradient" class="d-flex align-items-center gradient-bg" style="padding-top: 70px;">
     <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
@@ -41,40 +39,8 @@ include_once '_splash.php';
 
       </div>
     </section><!-- End About Section -->
-    
-   
 
-<?php
-$partners = get_image_db('assets/img/partners/');
-if ($partners) {?>
-    <!-- ======= Partners Section ======= -->
-    <section id="partners" class=" ">
-      <div class="container">
-      <div class="section-title">
-          <h2>Our Partners</h2>
-          <!-- <p><?php content('partners_intro') ?></p> TODO: uncomment -->
-        </div>
-
-      <div class="owl-carousel testimonials-carousel">
-<?php
-foreach ($partners as $person) {?>
-        <div class="testimonial-item" style="padding: 10px;">
-          <a href="<?php echo $person['link']; ?>" rel="noreferrer" target="_blank"><img src="assets/img/partners/<?php echo $person['file']; ?>" class="testimonial-img" alt="<?php echo $person['name']; ?>"></a>
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            <?php echo $person['about']; ?>
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-        </div>
-<?php } ?>
-
-        </div>
-
-      </div>
-    </section><!-- Partners Section -->
-<?php } ?>
-
-<?php } ?>
+<?php include "catalogue.php"; ?>
 
     <!-- ======= Contact Section ======= -->
     <section id="contact" class="contact section-bg">

@@ -14,3 +14,4 @@ window.pageName = "<?php echo cs_var('node'); ?>";
   </audio>
   <div id="splash-image" style="height: 100%; width: 100%; background: #ccc url(<?php echo cs_var('url'); ?>assets/shri-ma-lalithambika.jpg) no-repeat top center; background-size: contain; margin-top: 10px">
 </div>
+</div>
