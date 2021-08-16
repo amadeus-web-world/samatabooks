@@ -31,7 +31,7 @@ bootstrap(array(
 
 	'styles' => ['styles'],
 	'scripts' => ['home'],
-	//'head_hooks' => [__DIR__ . '/_ga.php', __DIR__ . '/_og-image.php', __DIR__ . '/_https.php'],
+	'head_hooks' => [__DIR__ . '/_head.php'], //__DIR__ . '/_ga.php', __DIR__ . '/_og-image.php', __DIR__ . '/_https.php'],
 	'safeName' => 'samata',
 	'url' => cs_var('live') ? ($local ? 'http://localhost/live/samatabooks-live/' : 'https://samatabooks.in/') //https://sites.panishq.com/lamprey-live/
 		: ($local ? 'http://localhost/live/samatabooks/' : 'https://qa.samatabooks.in/'),

@@ -1,14 +1,25 @@
-<?php
-include_once '_splash.php';
-?>
-
   <main id="main">
+
+  <section id="specials" class="section-bg">
+    <div class="row content">
+      <div class="col-sm-6">
+        <img class="img-fluid border" src="<?php echo cs_var('url');?>books/gita.jpg" /><br />
+        <?php content('specials_gita') ?>
+      </div>
+      <div class="col-sm-6">
+        <img class="img-fluid border" src="<?php echo cs_var('url');?>books/yoga.jpg" /><br />
+        <?php content('specials_yoga') ?>
+      </div>
+    </div>
+  </section>
 
   <!-- ======= Hero Section ======= -->
   <section id="hero-gradient" class="d-flex align-items-center gradient-bg" style="padding-top: 70px;">
     <div class="container position-relative" data-aos="fade-up" data-aos-delay="100">
       <div class="row justify-content-center">
         <div class="text-center">
+          <a href="tel:<?php content('contact_phone') ?>">Contact <img src="<?php echo cs_var('url');?>logo-samata.png" width="130" alt="Samata Books" /></a>
+          or <a href="<?php content('contact_email') ?>">email us</a>
           <h1><?php content('hero_heading'); ?></h1>
           <hr />
           <h2><?php content('hero_sub_heading'); ?></h2>
@@ -18,6 +29,9 @@ include_once '_splash.php';
       </div>
     </div>
   </section><!-- End Hero -->
+
+<?php include_once '_splash.php'; ?>
+<hr />
 
     <!-- ======= About Section ======= -->
     <section id="about" class="about section-bg">
