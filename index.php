@@ -2,6 +2,9 @@
 
   <section id="specials" class="section-bg">
     <div class="row content">
+      <div class="col-sm-12" style=" text-align: center;">
+        <img class="img-fluid border" src="<?php echo cs_var('url');?>books/prabodhasudhakara.jpg" /><br /><br /><br />
+      </div>
       <div class="col-sm-6">
         <img class="img-fluid border" src="<?php echo cs_var('url');?>books/gita.jpg" /><br />
         <?php content('specials_gita') ?>
