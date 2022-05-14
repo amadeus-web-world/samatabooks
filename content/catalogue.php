@@ -1,5 +1,5 @@
 <?php
-$home = cs_var('node') == 'index';
+$home = am_var('node') == 'index';
 ?>
     <!-- ======= Portfolio Section ======= -->
     <section style="margin-top: 40px" id="portfolio" class="portfolio">
@@ -8,7 +8,7 @@ $home = cs_var('node') == 'index';
         <div class="section-title">
           <h2><?php echo $home ? '<a href="catalogue/">Available Books</a>' : 'SamataBooks Catalogue 2020'; ?></h2>
           <p><?php content('catalogue_sub_heading'); ?></p>
-          <?php if (!$home) {?><p><a href="<?php echo cs_var('url');?>catalogue/">Available Books</a> | <a href="<?php echo cs_var('url');?>catalogue/all/">All Books</a></p><?php } ?>
+          <?php if (!$home) {?><p><a href="<?php echo am_var('url');?>catalogue/">Available Books</a> | <a href="<?php echo am_var('url');?>catalogue/all/">All Books</a></p><?php } ?>
           <p>Contact us with your chosen titles and we will send them to you immediately. Kindly note that shipping will be extra.</p>
         </div>
 
@@ -19,7 +19,7 @@ $books = get_image_folder_2p('books', 'sku');
 $cols = 'object';
 $prices = tsv_to_array(file_get_contents('catalogue.tsv'), $cols);
 
-$available = cs_var('page_parameter1') !== 'all';
+$available = am_var('page_parameter1') !== 'all';
 
 foreach ($books as $b) {
 $price = 'Not Found';
@@ -36,7 +36,7 @@ foreach ($prices as $price_item) {
 if ($available && $price == '') continue;
 ?>
           <div class="post">
-            <div class="pinbin-image"><img src="<?php echo cs_var('url');?>books/<?php echo $b['file']; ?>" class="img-fluid" alt="<?php echo $b['name']; ?>"></div>
+            <div class="pinbin-image"><img src="<?php echo am_var('url');?>books/<?php echo $b['file']; ?>" class="img-fluid" alt="<?php echo $b['name']; ?>"></div>
             <div class="pinbin-category"><?php echo $b['sku']; ?><br><?php if ($price) { ?>Price: Rs <?php echo $price; ?>/-<?php } else { echo 'Gone for Reprint'; } ?></div>
             <div class="pinbin-copy">
               <h4><?php echo $b['name']; ?></h4>

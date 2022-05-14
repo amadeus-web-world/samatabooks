@@ -9,23 +9,23 @@ $menu = [
 
 if (!function_exists('menu_cta')) {
 function menu_cta() {
-  echo sprintf('<a class="%s" href="tel:%s">%s</a>', cs_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_phone', 0), cs_var('select-menu') ? 'CALL' : content('contact_cta', 0));
+  echo sprintf('<a class="%s" href="tel:%s">%s</a>', am_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_phone', 0), am_var('select-menu') ? 'CALL' : content('contact_cta', 0));
 } }
 
 if (!function_exists('menu_cta2')) {
 function menu_cta2() {
-  echo sprintf('<a class="%s" href="mailto:%s?subject=Contact %s">%s</a>', cs_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_email', 0), cs_var('name'), cs_var('select-menu') ? 'MAIL' : content('contact_cta2', 0));
+  echo sprintf('<a class="%s" href="mailto:%s?subject=Contact %s">%s</a>', am_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_email', 0), am_var('name'), am_var('select-menu') ? 'MAIL' : content('contact_cta2', 0));
 } }
 
-if (cs_var('select-menu')) {
+if (am_var('select-menu')) {
 	echo '<select onchange="location.href=this.value;">';
 
-	$node = cs_var('node');
+	$node = am_var('node');
 	if ($node == 'index') $node = ''; else $node .= '/';
 
 	foreach ($menu as $slug => $text) {
 		$selected = $node == $slug ? ' selected="selected"' : '';
-		echo sprintf('<option value="%s"%s>%s</option>' . cs_var('nl'), cs_var('url') . $slug, $selected, $text);
+		echo sprintf('<option value="%s"%s>%s</option>' . am_var('nl'), am_var('url') . $slug, $selected, $text);
 	}
 
 	echo '</select>';
@@ -37,7 +37,7 @@ if (cs_var('select-menu')) {
 ?>
 <ul><?php foreach ($menu as $slug => $text) {?>
 
-  <li><a href="<?php echo cs_var('url') . $slug; ?>"><?php echo $text; ?></a></li><?php }?>
+  <li><a href="<?php echo am_var('url') . $slug; ?>"><?php echo $text; ?></a></li><?php }?>
   <li><?php menu_cta(); ?></li>
   <li><?php menu_cta2(); ?></li>
 </ul>

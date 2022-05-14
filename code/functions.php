@@ -1,4 +1,4 @@
 <?php
 //site specific functions go here
-read_contents('content.tsv');
+read_contents('data/content.tsv');
 ?>

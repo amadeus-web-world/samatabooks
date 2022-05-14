@@ -1,6 +1,6 @@
 <!-- wp:html -->
 <audio controls id="homemp3" style="min-width: 400px; width: 40%;"><source src="../assets/lalitha-full.mp3" type="audio/mpeg">Your browser does not support the audio element.</audio>
-<p>Download:&nbsp;<a href="../assets/lalitha-full.mp3" target="_blank" rel="noreferrer noopener"><?php echo cs_var('url'); ?>assets/lalitha-full.mp3</a></p>
+<p>Download:&nbsp;<a href="../assets/lalitha-full.mp3" target="_blank" rel="noreferrer noopener"><?php echo am_var('url'); ?>assets/lalitha-full.mp3</a></p>
 <!-- /wp:html -->
 
 <!-- wp:paragraph -->
