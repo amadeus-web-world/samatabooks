@@ -1,20 +1,21 @@
-#name	sku	price	description
-Advaitic Ratnas	ENG16		Lorem ipsum dolor sit amet consectetuer et risus faucibus dictum velit. Phasellus.
-Amritanubhava	SANENG6		Velit senectus congue Vestibulum tempus elit tristique id eget In Sed. Platea.
-Bhagavad Gita	SANENG1		Dictumst arcu lacus malesuada nulla nec nec nibh elit semper est. Adipiscing purus eget enim laoreet rhoncus tincidunt.
-Dakshinamurthy Stotra	SANENG2		Phasellus eros sodales orci eget nibh Morbi malesuada elit sed ut. Tellus consequat malesuada eu felis magna.
-Hanuman	DIS2	125	Gravida pulvinar nunc id et non volutpat fringilla fermentum vitae Aenean. Libero quis odio pretium non.
-He Can who thinks he can	ENG11	125	Congue neque vitae sed et habitant Cum et wisi.
-Jnaneswari	SANENG5		Curabitur Lorem arcu Vestibulum sed tellus urna pellentesque justo condimentum et.
-Nature_s Finer Forces	ENG11		Velit cursus accumsan consequat sapien tempor Mauris nibh elit.
-Preceptors of Advaita	ENG13		Eget sit ut amet neque lacinia libero interdum In fringilla ante. Ac.
-Sri Chakra	ENG9	300	Sapien mauris id Pellentesque nibh dignissim Nam leo nibh ac Quisque. Et Curabitur.
-Srimad Bhagavad Gita Vasishta_s Version	SANENG10		Id Fusce nibh Sed mattis vitae Aenean condimentum lobortis justo odio. Turpis cursus non semper nulla enim.
-Srividyai Enbathu Enna	TAM1		Sit scelerisque id Pellentesque tortor Curabitur condimentum tortor sollicitudin fringilla Curabitur. Nisl Phasellus Curabitur Ut leo pretium auctor.
-Taittiriya Upanishad	SANENG4	450	Nulla Nulla nibh quis cursus tincidunt Curabitur id pretium.
-Ten Great Cosmic Powers	ENG10		Auctor nascetur velit In ut adipiscing malesuada neque fringilla adipiscing tortor. Accumsan Aenean Nam.
-The Dedicated	ENG7		Venenatis nec auctor tempus nunc adipiscing Aliquam dolor tellus Quisque adipiscing. Ut eros enim.
-The Essence of Tripurarahasya	SANENG12	90	Nulla Curabitur Morbi Nam vitae risus semper nibh.
-The Essence of Yogavaasishta	SANENG7	500	Nullam volutpat Proin id Nullam dictum nunc lacus neque tempus at. Quisque vitae Ut Nam eros.
-The Practice of the Presence of God	ENG3	100	A Donec et Aenean tellus nunc dapibus volutpat sed vitae.
-The Way to Supreme Bliss	SANENG11		Mauris id Aliquam a dictumst Vestibulum Nulla Nam nibh Cras elit. Orci.
+#name	section	featured	sku	price	description
+Advaitic Ratnas	book		ENG16		Lorem ipsum dolor sit amet consectetuer et risus faucibus dictum velit. Phasellus.
+Amritanubhava	book		SANENG6		Velit senectus congue Vestibulum tempus elit tristique id eget In Sed. Platea.
+Bhagavad Gita	book	Y	SANENG1	800	Dictumst arcu lacus malesuada nulla nec nec nibh elit semper est. Adipiscing purus eget enim laoreet rhoncus tincidunt.
+Dakshinamurthy Stotra	book		SANENG2		Phasellus eros sodales orci eget nibh Morbi malesuada elit sed ut. Tellus consequat malesuada eu felis magna.
+Hanuman	book		DIS2	125	Gravida pulvinar nunc id et non volutpat fringilla fermentum vitae Aenean. Libero quis odio pretium non.
+He Can who thinks he can	book		ENG11	125	Congue neque vitae sed et habitant Cum et wisi.
+Jnaneswari	book		SANENG5		Curabitur Lorem arcu Vestibulum sed tellus urna pellentesque justo condimentum et.
+Nature_s Finer Forces	book		ENG11		Velit cursus accumsan consequat sapien tempor Mauris nibh elit.
+Prabodhasudhakara	book	Y	SANENG99	800	Congue neque vitae sed et habitant Cum et wisi.
+Preceptors of Advaita	book		ENG13		Eget sit ut amet neque lacinia libero interdum In fringilla ante. Ac.
+Sri Chakra	book		ENG9	300	Sapien mauris id Pellentesque nibh dignissim Nam leo nibh ac Quisque. Et Curabitur.
+Srimad Bhagavad Gita Vasishta_s Version	book		SANENG10		Id Fusce nibh Sed mattis vitae Aenean condimentum lobortis justo odio. Turpis cursus non semper nulla enim.
+Srividyai Enbathu Enna	book		TAM1		Sit scelerisque id Pellentesque tortor Curabitur condimentum tortor sollicitudin fringilla Curabitur. Nisl Phasellus Curabitur Ut leo pretium auctor.
+Taittiriya Upanishad	book		SANENG4	450	Nulla Nulla nibh quis cursus tincidunt Curabitur id pretium.
+Ten Great Cosmic Powers	book		ENG10		Auctor nascetur velit In ut adipiscing malesuada neque fringilla adipiscing tortor. Accumsan Aenean Nam.
+The Dedicated	book		ENG7		Venenatis nec auctor tempus nunc adipiscing Aliquam dolor tellus Quisque adipiscing. Ut eros enim.
+The Essence of Tripurarahasya	book		SANENG12	90	Nulla Curabitur Morbi Nam vitae risus semper nibh.
+The Essence of Yogavasishta	book	Y	SANENG7	800	Nullam volutpat Proin id Nullam dictum nunc lacus neque tempus at. Quisque vitae Ut Nam eros.
+The Practice of the Presence of God	book		ENG3	100	A Donec et Aenean tellus nunc dapibus volutpat sed vitae.
+The Way to Supreme Bliss	book		SANENG11		Mauris id Aliquam a dictumst Vestibulum Nulla Nam nibh Cras elit. Orci.

@@ -1,17 +1,26 @@
+<?php
+$featured = get_sheet('catalogue', 'featured')->sections['Y'];
+
+$sheet = get_sheet('catalogue');
+$books = $sheet->sections['book'];
+
+include am_var('theme_folder') . 'home.php';
+return;
+?>
 <?php read_contents('data/content.tsv'); ?>
   <main id="main">
 
   <section id="specials" class="section-bg">
     <div class="row content">
       <div class="col-sm-12" style=" text-align: center;">
-        <img class="img-fluid border" src="<?php echo am_var('url');?>books/prabodhasudhakara.jpg" /><br /><br /><br />
+        <img class="img-fluid border" src="<?php echo am_var('url');?>content/books/prabodhasudhakara.jpg" /><br /><br /><br />
       </div>
       <div class="col-sm-6">
-        <img class="img-fluid border" src="<?php echo am_var('url');?>books/gita.jpg" /><br />
+        <img class="img-fluid border" src="<?php echo am_var('url');?>content/books/gita.jpg" /><br />
         <?php content('specials_gita') ?>
       </div>
       <div class="col-sm-6">
-        <img class="img-fluid border" src="<?php echo am_var('url');?>books/yoga.jpg" /><br />
+        <img class="img-fluid border" src="<?php echo am_var('url');?>content/books/yoga.jpg" /><br />
         <?php content('specials_yoga') ?>
       </div>
     </div>

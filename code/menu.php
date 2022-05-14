@@ -1,43 +1,15 @@
-<?php
-$menu = [
-  '' => 'Home',
-  'catalogue/' => 'Books (Our Publication)',
-  'about-founder/' => 'About Founder',
-  'about-lalitha/' => 'Shri Ma Lalitha',
-  'about-authors/' => 'Authors',
-];
+<li class="menu-item"><a class="menu-link" href="<?php echo am_var('url'); ?>"><div>Home</div></a></li>
+<li class="menu-item"><a class="menu-link" href="<?php echo am_var('url'); ?>catalogue/"><div>Books</div></a>
+	<ul class="sub-menu-container">
+<?php render_menu([
+	'bhagavad-gita/' => 'Bhagavad Gita',
+	'the-essence-of-yogavasishta/' => 'Yogavasishta',
+	'prabodhasudhakara/' => 'Prabodhasudhakara',
+]); ?>
+	</ul>
+</li>
 
-if (!function_exists('menu_cta')) {
-function menu_cta() {
-  echo sprintf('<a class="%s" href="tel:%s">%s</a>', am_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_phone', 0), am_var('select-menu') ? 'CALL' : content('contact_cta', 0));
-} }
-
-if (!function_exists('menu_cta2')) {
-function menu_cta2() {
-  echo sprintf('<a class="%s" href="mailto:%s?subject=Contact %s">%s</a>', am_var('select-menu') ? 'menu-cta-select btn' : '', content('contact_email', 0), am_var('name'), am_var('select-menu') ? 'MAIL' : content('contact_cta2', 0));
-} }
-
-if (am_var('select-menu')) {
-	echo '<select onchange="location.href=this.value;">';
-
-	$node = am_var('node');
-	if ($node == 'index') $node = ''; else $node .= '/';
-
-	foreach ($menu as $slug => $text) {
-		$selected = $node == $slug ? ' selected="selected"' : '';
-		echo sprintf('<option value="%s"%s>%s</option>' . am_var('nl'), am_var('url') . $slug, $selected, $text);
-	}
-
-	echo '</select>';
-	menu_cta();
-	echo '&nbsp;&nbsp;';
-	menu_cta2();
-	return;
-}
-?>
-<ul><?php foreach ($menu as $slug => $text) {?>
-
-  <li><a href="<?php echo am_var('url') . $slug; ?>"><?php echo $text; ?></a></li><?php }?>
-  <li><?php menu_cta(); ?></li>
-  <li><?php menu_cta2(); ?></li>
-</ul>
+<?php function render_menu($menu) {
+foreach ($menu as $slug => $text) {?>
+  <li class="menu-item"><a class="menu-link" href="<?php echo am_var('url') . $slug; ?>"><?php echo $text; ?></a></li>
+<?php } }?>
