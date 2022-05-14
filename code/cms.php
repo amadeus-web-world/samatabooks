@@ -23,14 +23,17 @@ bootstrap(array(
 	'contact_cta_text' => 'Order a Book',
 
 	'start_year' => '1977',
-	//'theme' => 'pinbin',
+	'theme' => 'cv-writer',
+	'folder' => 'content/',
 
 	'styles' => ['styles'],
-	'scripts' => ['home'],
-	'url' => am_var('live') ? ($local ? 'http://localhost/live/samatabooks-live/' : 'https://samatabooks.in/')
-		: ($local ? 'http://localhost/live/samatabooks/' : 'https://qa.samatabooks.in/'),
+	'scripts' => ['home'], //'%app%themes/biz-land/assets/vendor/jquery/jquery.min'],
+	'url' => am_var('live') ? ($local ? 'http://localhost/samatabooks-live/' : 'https://samatabooks.in/')
+		: ($local ? 'http://localhost/samatabooks/' : 'https://qa2.samatabooks.in/'),
 	'path' => SITEPATH,
 ));
+
+load_amadeus_module('v2content');
 
 render();
 ?>

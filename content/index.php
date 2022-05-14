@@ -1,3 +1,4 @@
+<?php read_contents('data/content.tsv'); ?>
   <main id="main">
 
   <section id="specials" class="section-bg">
@@ -33,7 +34,7 @@
     </div>
   </section><!-- End Hero -->
 
-<?php include_once '_splash.php'; ?>
+<?php run_site_code('splash.php'); ?>
 <hr />
 
     <!-- ======= About Section ======= -->
