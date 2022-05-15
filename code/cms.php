@@ -28,8 +28,8 @@ bootstrap(array(
 	//'styles' => ['styles'],
 	'scripts' => ['home'],
 
-	'url' => am_var('live') ? ($local ? 'http://localhost/samatabooks-live/' : 'https://samatabooks.in/')
-		: ($local ? 'http://localhost/samatabooks/' : 'https://qa2.samatabooks.in/'),
+	'url' => am_var('live') ? ($local ? 'http://localhost/samatabooks-live/' : '//samatabooks.in/')
+		: ($local ? 'http://localhost/samatabooks/' : '//qa2.samatabooks.in/'),
 	'path' => SITEPATH,
 ));
 
