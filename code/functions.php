@@ -23,7 +23,7 @@ function item_r($col, $item, $return = false) {
 	if ($col == 'image')
 		$r = '%url%content/books/' . str_replace(' ', '-', $item[$cols['name']]) . '(' . $item[$cols['sku']] . ').jpg';
 	else if ($col == 'link' || $col == 'ajax')
-		$r = '%url%' . urlize($item[$cols['name']]) . '/' . ($col == 'ajax' ? 'embed/' : '');
+		$r = '%url%' . 'books/' . urlize($item[$cols['name']]) . '/' . ($col == 'ajax' ? 'embed/' : '');
 	else
 		$r = $item[$cols[$col]];
 

@@ -8,6 +8,8 @@
 ]); ?>
 	</ul>
 </li>
+<li class="menu-item"><a class="menu-link" href="tel:<?php echo am_var('phone') ?>">Call Us</a></li>
+<li class="menu-item"><a class="menu-link" href="mailto:<?php echo am_var('email') ?>" target="_blank">Email us</a></li>
 
 <?php function render_menu($menu) {
 foreach ($menu as $slug => $text) {?>
