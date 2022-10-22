@@ -20,7 +20,7 @@ $available = am_var('page_parameter1') !== 'all';
 
 foreach ($books->rows as $item) {
 	$price = if_item_r('price', $item) ? item_r('price', $item, true) : '';
-	$description = if_item_r('description', $item) ? item_r('description', $item, true) : 'Not Found';
+	$description = '***'; // if_item_r('description', $item) ? item_r('description', $item, true) : 'Not Found';
 
 if ($available && $price == '') continue;
 ?>
