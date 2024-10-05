@@ -1,9 +1,6 @@
 <?php
-
-include_once '../amadeus/framework/entry.php';
 include_once 'functions.php';
 
-am_var('live', endsWith(__DIR__,'-live'));
 $local = $_SERVER['HTTP_HOST'] ==='localhost';
 
 bootstrap(array(
@@ -24,15 +21,16 @@ bootstrap(array(
 
 	'start_year' => '1977',
 	'phone' => '+919444010706',
+	'email' => 'samatabooks@gmail.com',
 
 	//'styles' => ['styles'],
 	'scripts' => ['home'],
 
-	'url' => am_var('live') ? ($local ? 'http://localhost/samatabooks-live/' : '//samatabooks.in/')
-		: ($local ? 'http://localhost/samatabooks/' : '//qa2.samatabooks.in/'),
+	'url' => $local ? 'http://localhost/showcase/samatabooks/' : 'https://showcase.amadeusweb.com/samatabooks/',
 	'path' => SITEPATH,
 ));
 
+//TODO: Is needed?
 load_amadeus_module('v2content');
 
 render();
