@@ -1,0 +1,22 @@
+#key	value
+name	Samata Books
+safeName	samata
+
+iconName	Samata Books
+siteMenuName	Samata Books
+byline	Samatvam Yoga Uchyate
+
+
+footer-message	<strong>Contemporary Spirituality</strong><br /><br />At the <u>Personal Book Shop</u> (founded in 1950), exclusively dedicated to exploring worldly enquiry into inner states of meditation and bliss, we cater to all schools of religious and spiritual thought.
+footer-message2	<strong>Back to the Vedas</strong><br /><br />As humanity expands its consciousness in wells of gratitude, compassion and love, we are looking more and more to ancient Vedic Scriptures for guiding the inner spirit.
+
+year	1977
+phone	+919444010706
+email	samatabooks@gmail.com
+
+local-url	http://localhost/samatabooks/
+live-url	https://amadeusweb.world/samatabooks/
+showIn	work-folk
+
+	//TODO: Is needed?
+	load_amadeus_module(v2content);

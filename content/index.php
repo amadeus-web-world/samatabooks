@@ -1,8 +1,8 @@
 <?php
-$featured = get_sheet('catalogue', 'featured')->sections['Y'];
+$sheet = getSheet('catalogue', 'featured');
+$featured = $sheet->getAllItemsAsObject($sheet->group['Y'], 'enrichItem');
 
-$sheet = get_sheet('catalogue');
-$books = $sheet->sections['book'];
+$sheet = getSheet('catalogue');
+$books = $sheet->getAllItemsAsObject($sheet->group['book'], 'enrichItem');
 
-include am_var('theme_folder') . 'home.php';
-?>
+disk_include_once(SITEPATH . '/code/home.php', ['featured' => $featured, 'books' => $books]);

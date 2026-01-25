@@ -1,9 +1,9 @@
 <div style="padding: 30px;">
 <?php
-$book = am_var('page_parameter1');
+$book = getPageParameterAt();
 $file = SITEPATH . '/content/books/' . $book . '.md';
-if (file_exists($file)) {
-    render_txt_or_md($file);
+if (disk_file_exists($file)) {
+    renderAny($file);
 } else {
     echo '***description to follow';
 }
