@@ -42,7 +42,7 @@
 
 						<div id="portfolio" class="portfolio row grid-container gutter-50">
 
-							<?php foreach ($books as $item) {?>
+							<?php foreach ($books as $item) { $item['ajax'] = $item['link'] = '#' . urlize($item['name']);?>
 							<div class="portfolio-item col-12 col-sm-6 col-md-4 mb-3 mb-sm-0">
 								<div class="book-wrap">
 									<div class="book-card">

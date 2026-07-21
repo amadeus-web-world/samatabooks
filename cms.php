@@ -1,6 +1,7 @@
 <?php
 //addStyle('styles');
 if (nodeIs(SITEHOME)) addScript('home');
+if (is_live()) variable('cdn', 'https://businesses.joyfulearth.org/samatabooks/assets/cdn/');
 
 variables([
 	//TODO: 'sub-theme' => 'writer',

@@ -1,4 +1,4 @@
-<img class="img-fluid float-right img-max-300" src="%url%assets/shri-maa-lalithambika.jpg" />
+<img class="img-fluid float-right img-max-300" src="%site-base%assets/shri-maa-lalithambika.jpg" />
 
 ## About Maa Lalitha
 
@@ -17,21 +17,21 @@ ALLARTICLES
 ARTICLE-3COL-BOX
 
 ## Stotram (MS):
-[audio]%url%/assets/maa-lalitha-stotram.mp3[/audio]
+[audio]%site-base%assets/maa-lalitha-stotram.mp3[/audio]
 
 The Original Stotram by MS Subbulakshmi
 
 ARTICLE-CLOSE ARTICLE-3COL-BOX
 
 ## By Krishna:
-[audio]%url%/assets/maa-lalitha-full.mp3[/audio]
+[audio]%site-base%assets/maa-lalitha-full.mp3[/audio]
 
 The Full 1000 Names Chanting by Velury Krishna
 
 ARTICLE-CLOSE ARTICLE-3COL-BOX
 
 ## Preview (VK):
-[audio]%url%/assets/maa-lalitha.mp3[/audio]
+[audio]%site-base%assets/maa-lalitha.mp3[/audio]
 
 The first minute or so.
 
@@ -58,6 +58,4 @@ In verses 2 and 3 of the _Sahasranama_ she is described as
 * _Devakarya samudyata_ (one who manifested Herself for fulfilling the objects of the devas)
 are among other names mentioned in the sahasranama.
 
-Those interested may [contact our webmaster Imran](mailto:imran@amadeusweb.worldBTNEMAIL) to learn how to study / publish / translate.
-
-
+Those interested may [contact our webmaster Imran](mailto:imran@joyfulearth.orgBTNEMAIL) to learn how to study / publish / translate.
